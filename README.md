@@ -1,16 +1,39 @@
-## Hi there 👋
+<!-- Header Wave Banner -->
+<p align="center">
+  <img src="https://vercel.app" width="100%" />
+</p>
 
-<!--
-**aestheutic/aestheutic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Animasi Teks Mengetik -->
+<p align="center">
+  <img src="https://demolab.com." alt="Typing SVG" />
+</p>
 
-Here are some ideas to get you started:
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- Terminal Block Estetik -->
+```bash
+\$ whoami
+> developer in progress
+> status : learning & building
+> focus  : clean code & open-source
+```
+
+<br />
+
+<!-- Decorative Badges -->
+<p align="center">
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+  <img src="https://shields.io" />
+</p>
+
+<br />
+
+<p align="center">
+  <i>"First, solve the problem. Then, write the code."</i>
+</p>
+
+<!-- Footer Wave Banner -->
+<p align="center">
+  <img src="https://vercel.app" width="100%" />
+</p>
